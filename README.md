@@ -13,8 +13,7 @@ Currently building foundational depth in:
 **Actively working toward:**
 - First open source contribution to vLLM
 - ML Systems Architect trajectory (entry via Inference Infra Engineer)
-- MS in CS — ETH Zurich / TU Munich (Systems specialization)
-
+  
 ---
 
 ### What I'm Building

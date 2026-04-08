@@ -2,8 +2,6 @@
 
 # Sagar Rathi
 
-BSc Computer Science @ BITS Pilani · Scaler School of Technology, Bangalore
-
 Focused on **ML Systems** and **Inference Infrastructure** —
 the layer between research and production.
 
